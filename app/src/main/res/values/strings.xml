@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Calculateur</string>
+    <string name="error_empty">Veuillez remplir la surface et le nombre de pièces.</string>
+    <string name="error_number">Valeurs numériques invalides.</string>
+    <string name="impot_base">Impôt de base : %1$s</string>
+    <string name="impot_supp">impôt supplémentaire : %1$s</string>
+    <string name="impot_total">impôt Total : %1$s</string>
+</resources>

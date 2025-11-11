@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Calcul des impôts locaux"
+            android:textSize="22sp"
+            android:layout_marginBottom="16dp"/>
+
+
+        <EditText
+            android:id="@+id/input_surface"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Surface (m²)"
+            android:inputType="numberDecimal"
+            android:imeOptions="actionNext"
+            android:padding="12dp"/>
+
+        <EditText
+            android:id="@+id/input_pieces"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Nombre de pièces"
+            android:imeOptions="actionDone"
+            android:inputType="number"
+            android:padding="12dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="8dp">
+
+            <CheckBox
+                android:id="@+id/checkbox_piscine"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Piscine" />
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/button_calcul"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Calculer"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:id="@+id/result_breakdown"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:layout_marginTop="20dp"/>
+
+    </LinearLayout>
+</ScrollView>
